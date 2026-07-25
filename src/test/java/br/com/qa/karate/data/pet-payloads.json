@@ -1,0 +1,20 @@
+{
+  "petBase": {
+    "id": 0,
+    "name": "pet-automacao",
+    "category": { "id": 1, "name": "cachorros" },
+    "photoUrls": ["https://cdn.exemplo.com/pets/1.jpg"],
+    "tags": [{ "id": 1, "name": "vacinado" }],
+    "status": "available"
+  },
+  "statusValidos": [
+    { "status": "available" },
+    { "status": "pending" },
+    { "status": "sold" }
+  ],
+  "categorias": [
+    { "categoriaId": 1, "categoriaNome": "cachorros", "tagNome": "porte-grande" },
+    { "categoriaId": 2, "categoriaNome": "gatos", "tagNome": "pelo-curto" },
+    { "categoriaId": 3, "categoriaNome": "passaros", "tagNome": "canta" }
+  ]
+}

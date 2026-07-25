@@ -1,0 +1,27 @@
+# Build
+target/
+build/
+out/
+*.class
+
+# Relatorios gerados
+karate-reports/
+cucumber-html-reports/
+**/karate.log
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Maven Wrapper (o jar e baixado sob demanda)
+.mvn/wrapper/maven-wrapper.jar

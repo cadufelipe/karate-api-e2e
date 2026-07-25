@@ -1,0 +1,10 @@
+# Normaliza as quebras de linha no repositorio para LF.
+* text=auto eol=lf
+
+# O wrapper POSIX precisa manter LF: com CRLF o Linux do CI falha
+# com "bad interpreter". O wrapper do Windows precisa de CRLF.
+mvnw     text eol=lf
+*.sh     text eol=lf
+mvnw.cmd text eol=crlf
+*.cmd    text eol=crlf
+*.bat    text eol=crlf
